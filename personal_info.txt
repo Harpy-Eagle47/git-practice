@@ -1,2 +1,3 @@
 Name: Harper Messerschmidt
 Favorite subject: Computer Science
+Learning Git is fun!
